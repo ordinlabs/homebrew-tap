@@ -5,21 +5,21 @@
 class WsmCli < Formula
   desc "CLI for Ordin Labs Workspace Manager"
   homepage "https://github.com/ordinlabs/wsm-cli"
-  version "2.7.10"
+  version "2.7.11"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.10/wsm-cli_2.7.10_darwin_amd64.tar.gz"
-      sha256 "72cc6626bc8803009fd4b9d43bcb6ead67657d9cfbecbd683d3525a61d162ebc"
+      url "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.11/wsm-cli_2.7.11_darwin_amd64.tar.gz"
+      sha256 "b7cb7400aaa2b72102c484e42644523ea1611032703a69f62a31098ffd9cb8d2"
 
       define_method(:install) do
         bin.install "wsm-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.10/wsm-cli_2.7.10_darwin_arm64.tar.gz"
-      sha256 "4ad9400982246de520700fa8b1ed5aeb0a6c5b4d55aba7fda3bb0db97b6b8502"
+      url "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.11/wsm-cli_2.7.11_darwin_arm64.tar.gz"
+      sha256 "fc57062785d5528f266350b1b2b1abae3866bd030d87ce0c11d3a25e9ddab715"
 
       define_method(:install) do
         bin.install "wsm-cli"
@@ -29,15 +29,15 @@ class WsmCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.10/wsm-cli_2.7.10_linux_amd64.tar.gz"
-      sha256 "3eb340cdbeafdae46fcd344b1e796ec7dedea380ebce7d53424c26a5e86d1a78"
+      url "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.11/wsm-cli_2.7.11_linux_amd64.tar.gz"
+      sha256 "63535aa185f788030438a755fac1a60e26a37d9f975692d8f77f9299237780ba"
       define_method(:install) do
         bin.install "wsm-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.10/wsm-cli_2.7.10_linux_arm64.tar.gz"
-      sha256 "7e0dc4885b140d15bf739e2b8d1367781298cd6a3d5f40e89226b974e55d3159"
+      url "https://github.com/ordinlabs/wsm-cli/releases/download/v2.7.11/wsm-cli_2.7.11_linux_arm64.tar.gz"
+      sha256 "77fb5719ff7518c3949e3f6918bf7eac573b14f60f9073736a42e56e5fe396af"
       define_method(:install) do
         bin.install "wsm-cli"
       end
